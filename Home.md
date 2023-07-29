@@ -1,2 +1,1 @@
-# Welcome to the comodo-admin-web wiki!
-## 23
+Welcome to the comodo-admin-web wiki!
